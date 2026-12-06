@@ -89,3 +89,7 @@ Bu proje, bilginin evrensel olduğu ve saklanmaması gerektiği inancıyla **Cre
 ---
 
 **HİKMET-İ İDRİS** - *Kadim Bilginin Modern Arşivi.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
